@@ -1,0 +1,2424 @@
+{
+ "horse": {
+  "head": [
+   [
+    228,
+    1440
+   ],
+   [
+    232,
+    1400
+   ],
+   [
+    250,
+    1385
+   ],
+   [
+    266,
+    1368
+   ],
+   [
+    270,
+    1352
+   ],
+   [
+    296,
+    1352
+   ],
+   [
+    302,
+    1380
+   ],
+   [
+    312,
+    1400
+   ],
+   [
+    310,
+    1418
+   ],
+   [
+    292,
+    1420
+   ],
+   [
+    278,
+    1428
+   ],
+   [
+    270,
+    1447
+   ],
+   [
+    255,
+    1457
+   ],
+   [
+    234,
+    1454
+   ]
+  ],
+  "neck": [
+   238,
+   1446
+  ],
+  "ear": [
+   281,
+   1374
+  ],
+  "earR": 12,
+  "mane": [
+   [
+    233,
+    1408
+   ],
+   [
+    252,
+    1386
+   ],
+   [
+    268,
+    1366
+   ],
+   [
+    282,
+    1374
+   ],
+   [
+    264,
+    1394
+   ],
+   [
+    247,
+    1418
+   ],
+   [
+    236,
+    1428
+   ]
+  ],
+  "tail": [
+   [
+    92,
+    1418
+   ],
+   [
+    128,
+    1402
+   ],
+   [
+    154,
+    1402
+   ],
+   [
+    160,
+    1418
+   ],
+   [
+    148,
+    1448
+   ],
+   [
+    140,
+    1500
+   ],
+   [
+    92,
+    1505
+   ]
+  ],
+  "tailRoot": [
+   152,
+   1410
+  ],
+  "front": [
+   [
+    234,
+    1452
+   ],
+   [
+    288,
+    1448
+   ],
+   [
+    292,
+    1524
+   ],
+   [
+    230,
+    1524
+   ]
+  ],
+  "shoulder": [
+   258,
+   1452
+  ],
+  "hind": [
+   [
+    142,
+    1448
+   ],
+   [
+    224,
+    1448
+   ],
+   [
+    228,
+    1524
+   ],
+   [
+    136,
+    1524
+   ]
+  ],
+  "hip": [
+   190,
+   1446
+  ],
+  "belly": [
+   205,
+   1462,
+   32
+  ],
+  "nostril": [
+   305,
+   1406
+  ]
+ },
+ "spirit": {
+  "eyeL": [
+   838,
+   1719
+  ],
+  "eyeR": [
+   911,
+   1714
+  ],
+  "eyeR0": 13,
+  "eyeR1": 18,
+  "mouth": [
+   820,
+   1731,
+   940,
+   1768
+  ],
+  "face": [
+   876,
+   1738,
+   78,
+   44
+  ],
+  "center": [
+   905,
+   1728
+  ],
+  "radii": [
+   104,
+   112
+  ],
+  "bottom": [
+   905,
+   1830
+  ],
+  "symbol": [
+   868,
+   1690
+  ]
+ },
+ "dragon": {
+  "left": {
+   "neck": [
+    148,
+    528
+   ],
+   "hinge": [
+    106,
+    522
+   ],
+   "eye": [
+    93,
+    474
+   ],
+   "eyeR": 7,
+   "mouth": [
+    56,
+    523
+   ],
+   "head": [
+    [
+     26,
+     505
+    ],
+    [
+     36,
+     488
+    ],
+    [
+     52,
+     470
+    ],
+    [
+     66,
+     452
+    ],
+    [
+     80,
+     430
+    ],
+    [
+     98,
+     408
+    ],
+    [
+     118,
+     392
+    ],
+    [
+     140,
+     380
+    ],
+    [
+     170,
+     378
+    ],
+    [
+     185,
+     395
+    ],
+    [
+     190,
+     425
+    ],
+    [
+     182,
+     452
+    ],
+    [
+     166,
+     470
+    ],
+    [
+     158,
+     492
+    ],
+    [
+     152,
+     515
+    ],
+    [
+     140,
+     540
+    ],
+    [
+     120,
+     558
+    ],
+    [
+     96,
+     566
+    ],
+    [
+     70,
+     566
+    ],
+    [
+     50,
+     552
+    ],
+    [
+     34,
+     532
+    ]
+   ],
+   "jaw": [
+    [
+     40,
+     530
+    ],
+    [
+     56,
+     530
+    ],
+    [
+     72,
+     537
+    ],
+    [
+     88,
+     544
+    ],
+    [
+     100,
+     534
+    ],
+    [
+     108,
+     522
+    ],
+    [
+     116,
+     534
+    ],
+    [
+     112,
+     552
+    ],
+    [
+     96,
+     566
+    ],
+    [
+     70,
+     566
+    ],
+    [
+     50,
+     552
+    ]
+   ]
+  },
+  "right": {
+   "neck": [
+    931,
+    528
+   ],
+   "hinge": [
+    973,
+    522
+   ],
+   "eye": [
+    985,
+    475
+   ],
+   "eyeR": 7,
+   "mouth": [
+    1023,
+    523
+   ],
+   "head": [
+    [
+     1053,
+     505
+    ],
+    [
+     1043,
+     488
+    ],
+    [
+     1027,
+     470
+    ],
+    [
+     1013,
+     452
+    ],
+    [
+     999,
+     430
+    ],
+    [
+     981,
+     408
+    ],
+    [
+     961,
+     392
+    ],
+    [
+     939,
+     380
+    ],
+    [
+     909,
+     378
+    ],
+    [
+     894,
+     395
+    ],
+    [
+     889,
+     425
+    ],
+    [
+     897,
+     452
+    ],
+    [
+     913,
+     470
+    ],
+    [
+     921,
+     492
+    ],
+    [
+     927,
+     515
+    ],
+    [
+     939,
+     540
+    ],
+    [
+     959,
+     558
+    ],
+    [
+     983,
+     566
+    ],
+    [
+     1009,
+     566
+    ],
+    [
+     1029,
+     552
+    ],
+    [
+     1045,
+     532
+    ]
+   ],
+   "jaw": [
+    [
+     1039,
+     530
+    ],
+    [
+     1023,
+     530
+    ],
+    [
+     1007,
+     537
+    ],
+    [
+     991,
+     544
+    ],
+    [
+     979,
+     534
+    ],
+    [
+     971,
+     522
+    ],
+    [
+     963,
+     534
+    ],
+    [
+     967,
+     552
+    ],
+    [
+     983,
+     566
+    ],
+    [
+     1009,
+     566
+    ],
+    [
+     1029,
+     552
+    ]
+   ]
+  }
+ },
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "game": {
+  "x": 0,
+  "y": 666,
+  "w": 1080,
+  "h": 608
+ },
+ "built": "2026-12-18T21:00:42.685Z",
+ "order": [
+  "plate_00",
+  "clouds_bottom",
+  "sun",
+  "plate_03",
+  "mist",
+  "waterfall_right",
+  "waterfall_center",
+  "waterfall_left",
+  "ship_patch",
+  "water",
+  "sun_reflection",
+  "ship_a",
+  "ship_b",
+  "ship_d",
+  "ship_c",
+  "plate_15",
+  "windows",
+  "horse_patch",
+  "horse",
+  "blossoms_bottom",
+  "banner_left",
+  "banner_right",
+  "plate_22",
+  "spirit_patch",
+  "spirit_smoke_back",
+  "black_spirit",
+  "spirit_face_glow",
+  "spirit_eye_l",
+  "spirit_eye_r",
+  "spirit_mouth",
+  "spirit_teeth_low",
+  "spirit_fx",
+  "lightning_rest",
+  "spirit_smoke_front",
+  "plate_34",
+  "moon_halo",
+  "clouds_top",
+  "leaves_top",
+  "plate_38",
+  "blossoms_top_right",
+  "banner_top_right",
+  "musa_body",
+  "musa_ribbons",
+  "musa_armor",
+  "musa_face",
+  "musa_hair",
+  "musa_eye",
+  "katana",
+  "musa_hand",
+  "nameplate",
+  "dragon_right_patch",
+  "dragon_right",
+  "dragon_fire_right",
+  "dragon_left_patch",
+  "dragon_left",
+  "dragon_fire_left",
+  "crown",
+  "gem_crown_small",
+  "gem_crown_center",
+  "name_text",
+  "plate_60",
+  "gem_corner_br",
+  "gem_corner_bl",
+  "gem_corner_tr",
+  "gem_corner_tl",
+  "gem_frame_bottom",
+  "gem_bar_bottom",
+  "gem_bar_top",
+  "frame_fx_top",
+  "frame_fx_mid",
+  "frame_fx_bottom",
+  "frame_fx_corner_l",
+  "frame_fx_corner_r",
+  "royal_fx"
+ ],
+ "items": [
+  {
+   "id": "plate_00",
+   "kind": "plate",
+   "blend": "normal",
+   "tex": "plate_00.png",
+   "rect": [
+    0,
+    1274,
+    1080,
+    646
+   ],
+   "layers": [
+    "landscape"
+   ]
+  },
+  {
+   "id": "clouds_bottom",
+   "kind": "anim",
+   "effect": "clouds",
+   "fx": "cloud",
+   "blend": "add",
+   "tex": "clouds_bottom.png",
+   "rect": [
+    177,
+    1210,
+    796,
+    295
+   ],
+   "params": {
+    "depth": 0.7
+   }
+  },
+  {
+   "id": "sun",
+   "kind": "anim",
+   "effect": "sun",
+   "fx": "sun",
+   "blend": "normal",
+   "tex": "sun.png",
+   "rect": [
+    513,
+    1299,
+    227,
+    227
+   ],
+   "params": {
+    "center": [
+     626.6524973432519,
+     1412.248803827751
+    ]
+   }
+  },
+  {
+   "id": "plate_03",
+   "kind": "plate",
+   "blend": "normal",
+   "tex": "plate_03.png",
+   "rect": [
+    381,
+    1303,
+    699,
+    281
+   ],
+   "layers": [
+    "tower",
+    "fortress"
+   ]
+  },
+  {
+   "id": "mist",
+   "kind": "anim",
+   "effect": "mist",
+   "fx": "mist",
+   "blend": "add",
+   "tex": "mist.png",
+   "rect": [
+    -20,
+    1326,
+    914,
+    459
+   ],
+   "params": {
+    "depth": 0.5
+   }
+  },
+  {
+   "id": "waterfall_right",
+   "kind": "anim",
+   "effect": "waterfalls",
+   "fx": "flow",
+   "blend": "normal",
+   "tex": "waterfall_right.png",
+   "rect": [
+    703,
+    1537,
+    79,
+    166
+   ],
+   "params": {},
+   "flow": "waterfall_right_flow.png",
+   "aux": "waterfall_right_env.png"
+  },
+  {
+   "id": "waterfall_center",
+   "kind": "anim",
+   "effect": "waterfalls",
+   "fx": "flow",
+   "blend": "normal",
+   "tex": "waterfall_center.png",
+   "rect": [
+    542,
+    1549,
+    157,
+    122
+   ],
+   "params": {},
+   "flow": "waterfall_center_flow.png",
+   "aux": "waterfall_center_env.png"
+  },
+  {
+   "id": "waterfall_left",
+   "kind": "anim",
+   "effect": "waterfalls",
+   "fx": "flow",
+   "blend": "normal",
+   "tex": "waterfall_left.png",
+   "rect": [
+    369,
+    1543,
+    191,
+    126
+   ],
+   "params": {},
+   "flow": "waterfall_left_flow.png",
+   "aux": "waterfall_left_env.png"
+  },
+  {
+   "id": "ship_patch",
+   "kind": "anim",
+   "effect": "ships",
+   "fx": "patch",
+   "blend": "normal",
+   "tex": "ship_patch.png",
+   "rect": [
+    478,
+    1610,
+    282,
+    229
+   ],
+   "params": {}
+  },
+  {
+   "id": "water",
+   "kind": "anim",
+   "effect": "water",
+   "fx": "water",
+   "blend": "normal",
+   "tex": "water.png",
+   "rect": [
+    413,
+    1694,
+    406,
+    187
+   ],
+   "params": {},
+   "aux": "water_aux.png"
+  },
+  {
+   "id": "sun_reflection",
+   "kind": "anim",
+   "effect": "reflections",
+   "fx": "reflect",
+   "blend": "add",
+   "tex": "sun_reflection.png",
+   "rect": [
+    573,
+    1677,
+    132,
+    200
+   ],
+   "params": {
+    "axisX": 638.1296493092455
+   }
+  },
+  {
+   "id": "ship_a",
+   "kind": "anim",
+   "effect": "ships",
+   "fx": "ship",
+   "blend": "normal",
+   "tex": "ship_a.png",
+   "rect": [
+    485,
+    1648,
+    94,
+    116
+   ],
+   "params": {
+    "pivot": [
+     531.3921360255048,
+     1725.7416267942583
+    ],
+    "speed": 7.5,
+    "front": 0.55,
+    "hullY": 1725.7416267942583
+   },
+   "aux": "ship_a_sail.png"
+  },
+  {
+   "id": "ship_b",
+   "kind": "anim",
+   "effect": "ships",
+   "fx": "ship",
+   "blend": "normal",
+   "tex": "ship_b.png",
+   "rect": [
+    548,
+    1672,
+    54,
+    85
+   ],
+   "params": {
+    "pivot": [
+     573.8575982996812,
+     1725.7416267942583
+    ],
+    "speed": 6,
+    "front": 0.5,
+    "hullY": 1725.7416267942583
+   },
+   "aux": "ship_b_sail.png"
+  },
+  {
+   "id": "ship_d",
+   "kind": "anim",
+   "effect": "ships",
+   "fx": "ship",
+   "blend": "normal",
+   "tex": "ship_d.png",
+   "rect": [
+    659,
+    1683,
+    94,
+    103
+   ],
+   "params": {
+    "pivot": [
+     705.8448459086079,
+     1748.7081339712918
+    ],
+    "speed": 9,
+    "front": 0.8,
+    "hullY": 1748.7081339712918
+   },
+   "aux": "ship_d_sail.png"
+  },
+  {
+   "id": "ship_c",
+   "kind": "anim",
+   "effect": "ships",
+   "fx": "ship",
+   "blend": "normal",
+   "tex": "ship_c.png",
+   "rect": [
+    522,
+    1726,
+    113,
+    105
+   ],
+   "params": {
+    "pivot": [
+     588.7778958554729,
+     1785.4545454545455
+    ],
+    "speed": 11,
+    "front": 1,
+    "hullY": 1785.4545454545455
+   },
+   "aux": "ship_c_sail.png"
+  },
+  {
+   "id": "plate_15",
+   "kind": "plate",
+   "blend": "normal",
+   "tex": "plate_15.png",
+   "rect": [
+    271,
+    1639,
+    230,
+    169
+   ],
+   "layers": [
+    "harbor"
+   ]
+  },
+  {
+   "id": "windows",
+   "kind": "anim",
+   "effect": "windows",
+   "fx": "windows",
+   "blend": "add",
+   "tex": "windows.png",
+   "rect": [
+    270,
+    1310,
+    816,
+    475
+   ],
+   "params": {
+    "torches": [
+     [
+      1042.7,
+      1415.6,
+      22.3
+     ],
+     [
+      831.3,
+      1400.3,
+      19.8
+     ],
+     [
+      1005.3,
+      1428.2,
+      19.6
+     ],
+     [
+      394.4,
+      1760.5,
+      19.9
+     ],
+     [
+      284.6,
+      1738.7,
+      18
+     ],
+     [
+      780,
+      1406.7,
+      15.2
+     ],
+     [
+      800.5,
+      1404.3,
+      14.6
+     ],
+     [
+      460.1,
+      1709.5,
+      15.8
+     ],
+     [
+      802.1,
+      1545.8,
+      13.9
+     ],
+     [
+      407.5,
+      1703.5,
+      14.6
+     ],
+     [
+      789.9,
+      1410.2,
+      11.1
+     ],
+     [
+      1020.3,
+      1423.3,
+      13.6
+     ],
+     [
+      785.4,
+      1550.7,
+      10.5
+     ],
+     [
+      1011.5,
+      1458.2,
+      10.4
+     ]
+    ]
+   },
+   "aux": "windows_aux.png"
+  },
+  {
+   "id": "horse_patch",
+   "kind": "anim",
+   "effect": "horseHead",
+   "fx": "patch",
+   "blend": "normal",
+   "tex": "horse_patch.png",
+   "rect": [
+    110,
+    1343,
+    208,
+    192
+   ],
+   "params": {
+    "gate": [
+     "horseHead",
+     "horseEars",
+     "horseMane",
+     "horseTail",
+     "horseBreath",
+     "horseLegs"
+    ]
+   }
+  },
+  {
+   "id": "horse",
+   "kind": "anim",
+   "effect": "horseHead",
+   "fx": "horse",
+   "blend": "normal",
+   "tex": "horse.png",
+   "rect": [
+    91,
+    1345,
+    225,
+    187
+   ],
+   "params": {
+    "neck": [
+     238,
+     1446
+    ],
+    "ear": [
+     281,
+     1374
+    ],
+    "earR": 12,
+    "tailRoot": [
+     152,
+     1410
+    ],
+    "shoulder": [
+     258,
+     1452
+    ],
+    "hip": [
+     190,
+     1446
+    ],
+    "belly": [
+     205,
+     1462,
+     32
+    ],
+    "nostril": [
+     305,
+     1406
+    ]
+   },
+   "aux": "horse_rig.png",
+   "flow": "horse_rig2.png"
+  },
+  {
+   "id": "blossoms_bottom",
+   "kind": "anim",
+   "effect": "blossoms",
+   "fx": "sway",
+   "blend": "normal",
+   "tex": "blossoms_bottom.png",
+   "rect": [
+    -14,
+    1268,
+    1108,
+    428
+   ],
+   "params": {
+    "amp": 1.4
+   },
+   "aux": "blossoms_bottom_sway.png"
+  },
+  {
+   "id": "banner_left",
+   "kind": "anim",
+   "effect": "flags",
+   "fx": "cloth",
+   "blend": "normal",
+   "tex": "banner_left.png",
+   "rect": [
+    -7,
+    1291,
+    148,
+    268
+   ],
+   "params": {
+    "top": 1362.8708133971293,
+    "bottom": 1521.3397129186603,
+    "poleSide": "left"
+   },
+   "aux": "banner_left_cloth.png"
+  },
+  {
+   "id": "banner_right",
+   "kind": "anim",
+   "effect": "flags",
+   "fx": "cloth",
+   "blend": "normal",
+   "tex": "banner_right.png",
+   "rect": [
+    918,
+    1436,
+    188,
+    308
+   ],
+   "params": {
+    "top": 1491.4832535885168,
+    "bottom": 1710.8133971291866,
+    "poleSide": "right"
+   },
+   "aux": "banner_right_cloth.png"
+  },
+  {
+   "id": "plate_22",
+   "kind": "plate",
+   "blend": "normal",
+   "tex": "plate_22.png",
+   "rect": [
+    0,
+    1656,
+    264,
+    242
+   ],
+   "layers": [
+    "helmet"
+   ]
+  },
+  {
+   "id": "spirit_patch",
+   "kind": "anim",
+   "effect": "spiritHover",
+   "fx": "patch",
+   "blend": "normal",
+   "tex": "spirit_patch.png",
+   "rect": [
+    785,
+    1598,
+    241,
+    249
+   ],
+   "params": {
+    "gate": [
+     "spiritHover",
+     "spiritLaugh",
+     "spiritDischarge"
+    ]
+   }
+  },
+  {
+   "id": "spirit_smoke_back",
+   "kind": "anim",
+   "effect": "spiritSmoke",
+   "fx": "smoke",
+   "blend": "normal",
+   "tex": null,
+   "rect": [
+    720,
+    1520,
+    360,
+    400
+   ],
+   "params": {
+    "front": 0
+   }
+  },
+  {
+   "id": "black_spirit",
+   "kind": "anim",
+   "effect": "spiritHover",
+   "fx": "spirit",
+   "blend": "normal",
+   "tex": "black_spirit.png",
+   "rect": [
+    792,
+    1605,
+    226,
+    234
+   ],
+   "params": {
+    "part": 0
+   }
+  },
+  {
+   "id": "spirit_face_glow",
+   "kind": "anim",
+   "effect": "spiritHover",
+   "fx": "spirit",
+   "blend": "add",
+   "tex": "spirit_face_glow.png",
+   "rect": [
+    792,
+    1691,
+    144,
+    74
+   ],
+   "params": {
+    "part": 0
+   }
+  },
+  {
+   "id": "spirit_eye_l",
+   "kind": "anim",
+   "effect": "spiritHover",
+   "fx": "spirit",
+   "blend": "add",
+   "tex": "spirit_eye_l.png",
+   "rect": [
+    822,
+    1699,
+    38,
+    41
+   ],
+   "params": {
+    "part": 1
+   }
+  },
+  {
+   "id": "spirit_eye_r",
+   "kind": "anim",
+   "effect": "spiritHover",
+   "fx": "spirit",
+   "blend": "add",
+   "tex": "spirit_eye_r.png",
+   "rect": [
+    890,
+    1694,
+    43,
+    41
+   ],
+   "params": {
+    "part": 2
+   }
+  },
+  {
+   "id": "spirit_mouth",
+   "kind": "anim",
+   "effect": "spiritHover",
+   "fx": "spirit",
+   "blend": "add",
+   "tex": "spirit_mouth.png",
+   "rect": [
+    822,
+    1725,
+    110,
+    47
+   ],
+   "params": {
+    "part": 3
+   }
+  },
+  {
+   "id": "spirit_teeth_low",
+   "kind": "anim",
+   "effect": "spiritHover",
+   "fx": "spirit",
+   "blend": "add",
+   "tex": "spirit_teeth_low.png",
+   "rect": [
+    821,
+    1723,
+    113,
+    51
+   ],
+   "params": {
+    "part": 4
+   }
+  },
+  {
+   "id": "spirit_fx",
+   "kind": "anim",
+   "effect": "spiritLightning",
+   "fx": "spfx",
+   "blend": "add",
+   "tex": null,
+   "rect": [
+    600,
+    1440,
+    480,
+    480
+   ],
+   "params": {}
+  },
+  {
+   "id": "lightning_rest",
+   "kind": "anim",
+   "effect": "spiritLightning",
+   "fx": "crawl",
+   "blend": "add",
+   "tex": "lightning_rest.png",
+   "rect": [
+    -2,
+    1674,
+    1084,
+    206
+   ],
+   "params": {}
+  },
+  {
+   "id": "spirit_smoke_front",
+   "kind": "anim",
+   "effect": "spiritSmoke",
+   "fx": "smoke",
+   "blend": "normal",
+   "tex": null,
+   "rect": [
+    740,
+    1700,
+    340,
+    220
+   ],
+   "params": {
+    "front": 1
+   }
+  },
+  {
+   "id": "plate_34",
+   "kind": "plate",
+   "blend": "normal",
+   "tex": "plate_34.png",
+   "rect": [
+    0,
+    0,
+    1080,
+    666
+   ],
+   "layers": [
+    "sky_top",
+    "moon"
+   ]
+  },
+  {
+   "id": "moon_halo",
+   "kind": "anim",
+   "effect": "moonlight",
+   "fx": "halo",
+   "blend": "add",
+   "tex": "moon_halo.png",
+   "rect": [
+    574,
+    -8,
+    416,
+    281
+   ],
+   "params": {
+    "center": [
+     778.1509032943677,
+     64.49760765550239
+    ],
+    "radius": 111.90223166843784
+   }
+  },
+  {
+   "id": "clouds_top",
+   "kind": "anim",
+   "effect": "clouds",
+   "fx": "cloud",
+   "blend": "add",
+   "tex": "clouds_top.png",
+   "rect": [
+    125,
+    -64,
+    876,
+    415
+   ],
+   "params": {
+    "depth": 0.35
+   }
+  },
+  {
+   "id": "leaves_top",
+   "kind": "anim",
+   "effect": "blossoms",
+   "fx": "sway",
+   "blend": "normal",
+   "tex": "leaves_top.png",
+   "rect": [
+    884,
+    -20,
+    208,
+    122
+   ],
+   "params": {
+    "amp": 2.2
+   },
+   "aux": "leaves_top_sway.png"
+  },
+  {
+   "id": "plate_38",
+   "kind": "plate",
+   "blend": "normal",
+   "tex": "plate_38.png",
+   "rect": [
+    779,
+    89,
+    242,
+    131
+   ],
+   "layers": [
+    "pagoda_small",
+    "pagoda_big"
+   ]
+  },
+  {
+   "id": "blossoms_top_right",
+   "kind": "anim",
+   "effect": "blossoms",
+   "fx": "sway",
+   "blend": "normal",
+   "tex": "blossoms_top_right.png",
+   "rect": [
+    904,
+    -8,
+    190,
+    310
+   ],
+   "params": {
+    "amp": 1.4
+   },
+   "aux": "blossoms_top_right_sway.png"
+  },
+  {
+   "id": "banner_top_right",
+   "kind": "anim",
+   "effect": "flags",
+   "fx": "cloth",
+   "blend": "normal",
+   "tex": "banner_top_right.png",
+   "rect": [
+    965,
+    246,
+    141,
+    232
+   ],
+   "params": {
+    "top": 295.311004784689,
+    "bottom": 448.0382775119617,
+    "poleSide": "none"
+   },
+   "aux": "banner_top_right_cloth.png"
+  },
+  {
+   "id": "musa_body",
+   "kind": "anim",
+   "effect": "musaBreath",
+   "fx": "musa",
+   "blend": "normal",
+   "tex": "musa_body.png",
+   "rect": [
+    13,
+    -12,
+    1053,
+    690
+   ],
+   "params": {
+    "force": 0,
+    "wind": 0,
+    "glint": 0
+   }
+  },
+  {
+   "id": "musa_ribbons",
+   "kind": "anim",
+   "effect": "musaRibbons",
+   "fx": "musa",
+   "blend": "normal",
+   "tex": "musa_ribbons.png",
+   "rect": [
+    -18,
+    -18,
+    591,
+    536
+   ],
+   "params": {
+    "force": 0,
+    "wind": 2,
+    "glint": 0
+   }
+  },
+  {
+   "id": "musa_armor",
+   "kind": "anim",
+   "effect": "musaArmor",
+   "fx": "musa",
+   "blend": "normal",
+   "tex": "musa_armor.png",
+   "rect": [
+    486,
+    195,
+    559,
+    312
+   ],
+   "params": {
+    "force": 0,
+    "wind": 0,
+    "glint": 1
+   },
+   "aux": "musa_armor_metal.png"
+  },
+  {
+   "id": "musa_face",
+   "kind": "anim",
+   "effect": "musaHead",
+   "fx": "musa",
+   "blend": "normal",
+   "tex": "musa_face.png",
+   "rect": [
+    535,
+    33,
+    226,
+    210
+   ],
+   "params": {
+    "force": 0,
+    "wind": 0,
+    "glint": 0
+   }
+  },
+  {
+   "id": "musa_hair",
+   "kind": "anim",
+   "effect": "musaHair",
+   "fx": "musa",
+   "blend": "normal",
+   "tex": "musa_hair.png",
+   "rect": [
+    194,
+    -18,
+    616,
+    341
+   ],
+   "params": {
+    "force": 0,
+    "wind": 1,
+    "glint": 0
+   }
+  },
+  {
+   "id": "musa_eye",
+   "kind": "anim",
+   "effect": "musaEyes",
+   "fx": "eye",
+   "blend": "normal",
+   "tex": "musa_eye.png",
+   "rect": [
+    672,
+    79,
+    38,
+    27
+   ],
+   "params": {
+    "force": 1,
+    "wind": 0,
+    "glint": 0
+   },
+   "lid": "musa_eye_lid.png"
+  },
+  {
+   "id": "katana",
+   "kind": "anim",
+   "effect": "katana",
+   "fx": "katana",
+   "blend": "normal",
+   "tex": "katana.png",
+   "rect": [
+    7,
+    187,
+    1070,
+    361
+   ],
+   "params": {
+    "force": 3,
+    "wind": 0,
+    "glint": 0,
+    "blade": {
+     "A": [
+      370.1,
+      317.2
+     ],
+     "B": [
+      1041.6,
+      493.7
+     ],
+     "hw": 27,
+     "samples": 34492
+    }
+   },
+   "aux": "katana_blade.png"
+  },
+  {
+   "id": "musa_hand",
+   "kind": "anim",
+   "effect": "musaHand",
+   "fx": "musa",
+   "blend": "normal",
+   "tex": "musa_hand.png",
+   "rect": [
+    175,
+    245,
+    153,
+    148
+   ],
+   "params": {
+    "force": 2,
+    "wind": 0,
+    "glint": 0
+   }
+  },
+  {
+   "id": "nameplate",
+   "kind": "anim",
+   "effect": "nameSheen",
+   "fx": "royal",
+   "blend": "normal",
+   "tex": "nameplate.png",
+   "rect": [
+    162,
+    435,
+    760,
+    189
+   ],
+   "params": {
+    "kind": 0,
+    "star": [
+     0,
+     0,
+     0
+    ],
+    "seed": 0.308
+   }
+  },
+  {
+   "id": "dragon_right_patch",
+   "kind": "anim",
+   "effect": "dragonHead",
+   "fx": "patch",
+   "blend": "normal",
+   "tex": "dragon_right_patch.png",
+   "rect": [
+    826,
+    363,
+    238,
+    281
+   ],
+   "params": {
+    "gate": [
+     "dragonHead",
+     "dragonJaw",
+     "dragonFire"
+    ]
+   }
+  },
+  {
+   "id": "dragon_right",
+   "kind": "anim",
+   "effect": "dragonHead",
+   "fx": "dragon",
+   "blend": "normal",
+   "tex": "dragon_right.png",
+   "rect": [
+    827,
+    362,
+    235,
+    281
+   ],
+   "params": {
+    "side": "right",
+    "neck": [
+     931,
+     528
+    ],
+    "hinge": [
+     973,
+     522
+    ],
+    "eye": [
+     985,
+     475
+    ],
+    "eyeR": 7,
+    "mouth": [
+     1023,
+     523
+    ]
+   },
+   "aux": "dragon_right_rig.png"
+  },
+  {
+   "id": "dragon_fire_right",
+   "kind": "anim",
+   "effect": "dragonFire",
+   "fx": "fire",
+   "blend": "add",
+   "tex": null,
+   "rect": [
+    902,
+    318,
+    178,
+    262
+   ],
+   "params": {
+    "side": "right"
+   }
+  },
+  {
+   "id": "dragon_left_patch",
+   "kind": "anim",
+   "effect": "dragonHead",
+   "fx": "patch",
+   "blend": "normal",
+   "tex": "dragon_left_patch.png",
+   "rect": [
+    17,
+    366,
+    236,
+    279
+   ],
+   "params": {
+    "gate": [
+     "dragonHead",
+     "dragonJaw",
+     "dragonFire"
+    ]
+   }
+  },
+  {
+   "id": "dragon_left",
+   "kind": "anim",
+   "effect": "dragonHead",
+   "fx": "dragon",
+   "blend": "normal",
+   "tex": "dragon_left.png",
+   "rect": [
+    18,
+    366,
+    234,
+    277
+   ],
+   "params": {
+    "side": "left",
+    "neck": [
+     148,
+     528
+    ],
+    "hinge": [
+     106,
+     522
+    ],
+    "eye": [
+     93,
+     474
+    ],
+    "eyeR": 7,
+    "mouth": [
+     56,
+     523
+    ]
+   },
+   "aux": "dragon_left_rig.png"
+  },
+  {
+   "id": "dragon_fire_left",
+   "kind": "anim",
+   "effect": "dragonFire",
+   "fx": "fire",
+   "blend": "add",
+   "tex": null,
+   "rect": [
+    0,
+    318,
+    178,
+    262
+   ],
+   "params": {
+    "side": "left"
+   }
+  },
+  {
+   "id": "crown",
+   "kind": "anim",
+   "effect": "crownShine",
+   "fx": "royal",
+   "blend": "normal",
+   "tex": "crown.png",
+   "rect": [
+    357,
+    288,
+    358,
+    189
+   ],
+   "params": {
+    "kind": 0,
+    "star": [
+     0,
+     0,
+     0
+    ],
+    "seed": 0.936
+   }
+  },
+  {
+   "id": "gem_crown_small",
+   "kind": "anim",
+   "effect": "gemSparkle",
+   "fx": "royal",
+   "blend": "normal",
+   "tex": "gem_crown_small.png",
+   "rect": [
+    384,
+    399,
+    306,
+    53
+   ],
+   "params": {
+    "kind": 1,
+    "star": [
+     0,
+     0,
+     0
+    ],
+    "seed": 0.094
+   }
+  },
+  {
+   "id": "gem_crown_center",
+   "kind": "anim",
+   "effect": "gemSparkle",
+   "fx": "royal",
+   "blend": "normal",
+   "tex": "gem_crown_center.png",
+   "rect": [
+    481,
+    327,
+    113,
+    153
+   ],
+   "params": {
+    "kind": 1,
+    "star": [
+     537.5,
+     395.5,
+     1
+    ],
+    "seed": 0.911
+   }
+  },
+  {
+   "id": "name_text",
+   "kind": "anim",
+   "effect": "nameSheen",
+   "fx": "royal",
+   "blend": "normal",
+   "tex": "name_text.png",
+   "rect": [
+    206,
+    454,
+    675,
+    112
+   ],
+   "params": {
+    "kind": 2,
+    "star": [
+     0,
+     0,
+     0
+    ],
+    "seed": 0.046
+   }
+  },
+  {
+   "id": "plate_60",
+   "kind": "plate",
+   "blend": "normal",
+   "tex": "plate_60.png",
+   "rect": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "layers": [
+    "logo",
+    "frame_bottom",
+    "frame_corner_top_right",
+    "frame_corner_top_left",
+    "frame_rail_right",
+    "frame_rail_left",
+    "frame_bar_bottom",
+    "frame_bar_top",
+    "frame_window_edge_top",
+    "frame_window_edge_bottom"
+   ]
+  },
+  {
+   "id": "gem_corner_br",
+   "kind": "anim",
+   "effect": "gemSparkle",
+   "fx": "royal",
+   "blend": "normal",
+   "tex": "gem_corner_br.png",
+   "rect": [
+    1037,
+    1260,
+    57,
+    60
+   ],
+   "params": {
+    "kind": 1,
+    "star": [
+     1063.5,
+     1280.5,
+     1
+    ],
+    "seed": 0.153
+   }
+  },
+  {
+   "id": "gem_corner_bl",
+   "kind": "anim",
+   "effect": "gemSparkle",
+   "fx": "royal",
+   "blend": "normal",
+   "tex": "gem_corner_bl.png",
+   "rect": [
+    -14,
+    1260,
+    61,
+    60
+   ],
+   "params": {
+    "kind": 1,
+    "star": [
+     19.5,
+     1280.5,
+     1
+    ],
+    "seed": 0.754
+   }
+  },
+  {
+   "id": "gem_corner_tr",
+   "kind": "anim",
+   "effect": "gemSparkle",
+   "fx": "royal",
+   "blend": "normal",
+   "tex": "gem_corner_tr.png",
+   "rect": [
+    1034,
+    599,
+    60,
+    69
+   ],
+   "params": {
+    "kind": 1,
+    "star": [
+     1065.5,
+     633.5,
+     1
+    ],
+    "seed": 0.419
+   }
+  },
+  {
+   "id": "gem_corner_tl",
+   "kind": "anim",
+   "effect": "gemSparkle",
+   "fx": "royal",
+   "blend": "normal",
+   "tex": "gem_corner_tl.png",
+   "rect": [
+    -14,
+    599,
+    59,
+    72
+   ],
+   "params": {
+    "kind": 1,
+    "star": [
+     19.5,
+     630.5,
+     1
+    ],
+    "seed": 0.061
+   }
+  },
+  {
+   "id": "gem_frame_bottom",
+   "kind": "anim",
+   "effect": "gemSparkle",
+   "fx": "royal",
+   "blend": "normal",
+   "tex": "gem_frame_bottom.png",
+   "rect": [
+    474,
+    1810,
+    132,
+    129
+   ],
+   "params": {
+    "kind": 1,
+    "star": [
+     540.5,
+     1870.5,
+     1
+    ],
+    "seed": 0.345
+   }
+  },
+  {
+   "id": "gem_bar_bottom",
+   "kind": "anim",
+   "effect": "gemSparkle",
+   "fx": "royal",
+   "blend": "normal",
+   "tex": "gem_bar_bottom.png",
+   "rect": [
+    474,
+    1254,
+    131,
+    108
+   ],
+   "params": {
+    "kind": 1,
+    "star": [
+     538.5,
+     1281.5,
+     1
+    ],
+    "seed": 0.397
+   }
+  },
+  {
+   "id": "gem_bar_top",
+   "kind": "anim",
+   "effect": "gemSparkle",
+   "fx": "royal",
+   "blend": "normal",
+   "tex": "gem_bar_top.png",
+   "rect": [
+    476,
+    534,
+    126,
+    147
+   ],
+   "params": {
+    "kind": 1,
+    "star": [
+     537.5,
+     609.5,
+     1
+    ],
+    "seed": 0.313
+   }
+  },
+  {
+   "id": "frame_fx_top",
+   "kind": "anim",
+   "effect": "frameEnergy",
+   "fx": "frame",
+   "blend": "add",
+   "tex": null,
+   "aux": "frame_fx_top.png",
+   "rect": [
+    0,
+    532,
+    1080,
+    140
+   ],
+   "params": {
+    "dir": 1
+   }
+  },
+  {
+   "id": "frame_fx_mid",
+   "kind": "anim",
+   "effect": "frameEnergy",
+   "fx": "frame",
+   "blend": "add",
+   "tex": null,
+   "aux": "frame_fx_mid.png",
+   "rect": [
+    0,
+    1262,
+    1080,
+    96
+   ],
+   "params": {
+    "dir": -1
+   }
+  },
+  {
+   "id": "frame_fx_bottom",
+   "kind": "anim",
+   "effect": "frameEnergy",
+   "fx": "frame",
+   "blend": "add",
+   "tex": null,
+   "aux": "frame_fx_bottom.png",
+   "rect": [
+    0,
+    1790,
+    1080,
+    130
+   ],
+   "params": {
+    "dir": 1
+   }
+  },
+  {
+   "id": "frame_fx_corner_l",
+   "kind": "anim",
+   "effect": "frameEnergy",
+   "fx": "frame",
+   "blend": "add",
+   "tex": null,
+   "aux": "frame_fx_corner_l.png",
+   "rect": [
+    0,
+    0,
+    96,
+    140
+   ],
+   "params": {
+    "dir": 1
+   }
+  },
+  {
+   "id": "frame_fx_corner_r",
+   "kind": "anim",
+   "effect": "frameEnergy",
+   "fx": "frame",
+   "blend": "add",
+   "tex": null,
+   "aux": "frame_fx_corner_r.png",
+   "rect": [
+    984,
+    0,
+    96,
+    140
+   ],
+   "params": {
+    "dir": -1
+   }
+  },
+  {
+   "id": "royal_fx",
+   "kind": "anim",
+   "effect": "royalCharge",
+   "fx": "royalfx",
+   "blend": "add",
+   "tex": null,
+   "rect": [
+    0,
+    240,
+    1080,
+    432
+   ],
+   "params": {
+    "gem": [
+     537.5,
+     395.5
+    ]
+   }
+  }
+ ],
+ "emitters": {
+  "petals": [
+   {
+    "rect": [
+     958.3,
+     28.9,
+     126.24867162592986,
+     298.5645933014354
+    ],
+    "rate": 1
+   },
+   {
+    "rect": [
+     0,
+     1492.6,
+     252.49734325185972,
+     160.76555023923444
+    ],
+    "rate": 1
+   },
+   {
+    "rect": [
+     906.7,
+     1280.2,
+     172.15727948990437,
+     91.86602870813397
+    ],
+    "rate": 0.6
+   }
+  ],
+  "leaves": [
+   {
+    "rect": [
+     918.2,
+     -40,
+     161.8278427205101,
+     160.76555023923444
+    ],
+    "rate": 1
+   }
+  ],
+  "embers": [
+   {
+    "rect": [
+     0,
+     1740,
+     260,
+     170
+    ],
+    "rate": 1
+   },
+   {
+    "rect": [
+     760,
+     1700,
+     320,
+     200
+    ],
+    "rate": 1
+   },
+   {
+    "rect": [
+     180,
+     300,
+     720,
+     340
+    ],
+    "rate": 0.9
+   }
+  ],
+  "sparks": [
+   {
+    "rect": [
+     800,
+     1640,
+     260,
+     180
+    ],
+    "rate": 1
+   },
+   {
+    "rect": [
+     0,
+     1760,
+     200,
+     140
+    ],
+    "rate": 0.8
+   }
+  ],
+  "motes": [
+   {
+    "rect": [
+     642.7,
+     -40,
+     436.1317747077577,
+     321.5311004784689
+    ],
+    "rate": 1
+   },
+   {
+    "rect": [
+     0,
+     1300,
+     1080,
+     330
+    ],
+    "rate": 0.7
+   }
+  ]
+ },
+ "torches": [
+  [
+   1042.7,
+   1415.6,
+   22.3
+  ],
+  [
+   831.3,
+   1400.3,
+   19.8
+  ],
+  [
+   1005.3,
+   1428.2,
+   19.6
+  ],
+  [
+   394.4,
+   1760.5,
+   19.9
+  ],
+  [
+   284.6,
+   1738.7,
+   18
+  ],
+  [
+   780,
+   1406.7,
+   15.2
+  ],
+  [
+   800.5,
+   1404.3,
+   14.6
+  ],
+  [
+   460.1,
+   1709.5,
+   15.8
+  ],
+  [
+   802.1,
+   1545.8,
+   13.9
+  ],
+  [
+   407.5,
+   1703.5,
+   14.6
+  ],
+  [
+   789.9,
+   1410.2,
+   11.1
+  ],
+  [
+   1020.3,
+   1423.3,
+   13.6
+  ],
+  [
+   785.4,
+   1550.7,
+   10.5
+  ],
+  [
+   1011.5,
+   1458.2,
+   10.4
+  ]
+ ],
+ "rig": {
+  "head": [
+   648,
+   120,
+   108,
+   104
+  ],
+  "headFall": 45,
+  "neck": [
+   632,
+   230
+  ],
+  "arm": [
+   470,
+   335,
+   235,
+   318
+  ],
+  "armR": 48,
+  "armFall": 30,
+  "shoulderArm": [
+   470,
+   335
+  ],
+  "grip": [
+   248,
+   318
+  ],
+  "sh1": [
+   860,
+   290,
+   170
+  ],
+  "sh2": [
+   470,
+   300,
+   110
+  ],
+  "chest": [
+   620,
+   660
+  ],
+  "rootY": 666,
+  "ribbonAttach": [
+   540,
+   262
+  ],
+  "eye": [
+   689,
+   92,
+   9,
+   4.5
+  ]
+ },
+ "note": "Reihenfolge unten->oben. plate = statische, vorkomponierte Ebenenfolge. Texturen: Farbe nicht vormultipliziert; *_sail/_cloth/_sway/_env/_aux = Hilfsmasken (ohne Vormultiplikation laden)."
+}

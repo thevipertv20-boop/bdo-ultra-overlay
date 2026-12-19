@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' blob: data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Stream Overlay 1080×1920</title>
+<link rel="icon" href="data:,">
+<!-- This is unofficial content which contains copyrighted materials and IP from Pearl Abyss, and is not official/endorsed content. -->
+<style>
+  html, body { margin: 0; padding: 0; background: transparent; overflow: hidden; }
+  /* Gerendert wird immer in 1080×1920; die Anzeige passt sich ein (ganz sichtbar, zentriert, 9:16). Bei 1080×1920 exakt 1:1. */
+  canvas { display: block; position: fixed; inset: 0; margin: auto; width: min(100vw, calc(100vh * 9 / 16)); height: min(100vh, calc(100vw * 16 / 9)); }
+  #hud { position: fixed; left: 8px; top: 8px; font: 12px/1.35 Consolas, monospace; color: #e8f0ff; background: rgba(0,0,0,.6); padding: 6px 8px; border-radius: 4px; white-space: pre; pointer-events: none; display: none; }
+  #err { position: fixed; left: 0; right: 0; top: 40%; text-align: center; font: 16px sans-serif; color: #fff; background: #800; padding: 12px; display: none; }
+</style>
+</head>
+<body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<div id="hud"></div>
+<div id="err"></div>
+<script src="engine.js"></script>
+<script>
+// Statische Web-Version: kein Server, keine Kundendaten, keine Cookies. Alle Einstellungen kommen aus der URL (siehe README.md).
+(async () => {
+  const P = new URLSearchParams(location.search), $ = (i) => document.getElementById(i);
+  const num = (v, lo, hi, d) => (v === undefined || v === '' || !Number.isFinite(+v) ? d : Math.min(hi, Math.max(lo, +v)));
+  const FONTS = ['Palatino Linotype', 'Georgia', 'Times New Roman', 'Constantia', 'Cambria', 'Book Antiqua', 'Impact'];
+  // ---- Profile wie in der lokalen Kundenverwaltung
+  const PROFILES = {
+    standard: () => {},
+    performance: (s) => { s.quality = 'low'; for (const k of ['particles', 'sparks', 'frameSparks', 'mist', 'clouds', 'spiritSmoke', 'horseVapor']) s.effects[k].strength = 0.6; },
+    cinematic: (s) => { s.quality = 'ultra'; for (const k of ['katanaRunes', 'dragonGold', 'crownShine', 'gemSparkle', 'nameSheen', 'frameEnergy', 'sun', 'moonlight']) s.effects[k].strength = 1.2; },
+    dezent: (s) => { for (const e of Object.values(s.effects)) { e.strength = 0.6; e.speed = 0.8; }
+      for (const k of ['katanaLightning', 'spiritLightning', 'frameLightning', 'frameSparks', 'dragonFire', 'royalCharge', 'spiritDischarge', 'katanaCharge', 'sparks']) s.effects[k].on = false; },
+    showtime: (s) => { s.quality = 'ultra'; for (const k of ['dragonFire', 'royalCharge', 'frameEnergy', 'frameLightning', 'frameSparks', 'gemSparkle', 'katanaCharge', 'spiritDischarge']) Object.assign(s.effects[k], { strength: 1.3, speed: 1.2 }); },
+  };
+  // ---- Zustand aus der URL
+  const st = BDO_GL.defaultState(), own = (o, k) => Object.prototype.hasOwnProperty.call(o, k);
+  const prof = (P.get('profile') || '').toLowerCase(); if (own(PROFILES, prof)) PROFILES[prof](st);
+  const q = (P.get('quality') || P.get('q') || '').toLowerCase(); if (['low', 'high', 'ultra'].includes(q)) st.quality = q;
+  for (const part of (P.get('fx') || '').split(',')) { const [k, a, b] = part.split(':'); if (!own(st.effects, k)) continue;   // fx=effekt:stärke:tempo
+    const e = st.effects[k]; e.strength = num(a, 0, 2, e.strength); e.speed = num(b, 0.1, 3, e.speed); }
+  for (const k of (P.get('off') || '').split(',')) if (own(st.effects, k)) st.effects[k].on = false;
+  st.rest = P.get('rest') === '1';
+  const name = (P.get('name') || '').replace(/[\u0000-\u001f\u007f]/g, '').trim().slice(0, 32);
+  const streamer = name ? { text: name, upper: P.get('upper') !== '0', font: FONTS.find((f) => f.toLowerCase() === (P.get('font') || '').toLowerCase()) || FONTS[0] } : null;
+  const quality = st.quality, hud = P.get('hud') === '1';
+
+  // ---- Start; Netzwerkfehler: still bleiben und erneut laden (5, 10, 20 … 60 s), im Stream erscheint keine Fehlermeldung
+  const key = 'bdo-retry', tries = () => { try { return +sessionStorage.getItem(key) || 0; } catch { return 0; } }, setTries = (n) => { try { sessionStorage.setItem(key, n); } catch {} };
+  const fail = (e, retry) => { console.error(e); (window.__bdo ||= {}).error = e.message;
+    if (hud || !retry) { $('err').textContent = 'Overlay-Fehler: ' + e.message.split('\n')[0]; $('err').style.display = 'block'; }
+    if (retry) { const n = tries(); setTries(n + 1); setTimeout(() => location.reload(), Math.min(60000, 5000 * 2 ** n)); } };
+  let eng;
+  try { eng = new BDO_GL.Engine($('c'), { quality, base: 'assets/' }); } catch (e) { return fail(e, false); }
+  window.__bdo = { eng, ready: false, actions: 0, state: st, streamer };
+  try { await eng.load(); } catch (e) { return fail(e, true); }
+  setTries(0);
+  eng.setState(JSON.parse(JSON.stringify(st)));
+  await eng.setStreamerName(streamer);
+  if (P.get('test') === '1') { // Vorführung: alle Testanimationen nacheinander
+    const list = Object.entries(BDO_GL.EFFECTS).flatMap(([k, v]) => Object.keys(v.tests).map((n) => [k, n]));
+    let i = 0; setInterval(() => { const [k, n] = list[i++ % list.length]; eng.action(k, n); window.__bdo.actions++; }, num(P.get('testms') || '', 50, 60000, 1700));
+  }
+  window.__bdo.ready = true;
+
+  // ---- Bildschleife: LOW 30, HIGH/ULTRA 60 FPS
+  let next = 0, interval = 1000 / BDO_GL.QUALITY[quality].fps, fpsCount = 0, gen = 0;
+  const loop = (t, g) => {
+    if (g !== gen) return;
+    requestAnimationFrame((x) => loop(x, g));
+    if (eng.lostNow || t < next - 1.5) return;
+    next = Math.max(next + interval, t + interval * 0.5);
+    eng.frame(t); fpsCount++;
+  };
+  let lostT = 0;
+  eng.onLost = () => { clearTimeout(lostT); lostT = setTimeout(() => { if (eng.lostNow) location.reload(); }, 4000); };
+  eng.onRestored = () => { clearTimeout(lostT); next = 0; };
+  eng.onRestoreFailed = (e) => { clearTimeout(lostT); fail(e, true); };
+  addEventListener('pagehide', () => eng.release());
+  addEventListener('pageshow', (e) => { if (e.persisted) location.reload(); });
+  requestAnimationFrame((x) => loop(x, gen));
+
+  // ---- Adaptive Qualität (optional, adaptive=1), Wächter gegen Stillstand, Anzeige (hud=1)
+  const adaptive = P.get('adaptive') === '1', ORDER = ['low', 'high', 'ultra'];
+  let cur = quality, bad = 0, good = 0, lastChange = performance.now(), probe = 0, blockedUntil = 0, lastFrames = -1, still = 0;
+  const switchTo = (x) => { if (!eng.setQuality(x)) return; cur = x; interval = 1000 / BDO_GL.QUALITY[x].fps; next = 0; lastChange = performance.now(); bad = good = 0; };
+  setInterval(() => {
+    const fps = fpsCount, now = performance.now(), visible = document.visibilityState === 'visible' && !eng.lostNow, f = eng.perf.frames; fpsCount = 0;
+    if (visible && f === lastFrames) { if (++still >= 5) { still = 0; gen++; next = 0; requestAnimationFrame((x) => loop(x, gen)); } } else still = 0;
+    lastFrames = f;
+    const s = eng.stats(); window.__bdo.stats = s;
+    if (hud) { $('hud').style.display = 'block'; $('hud').textContent = `${s.quality.toUpperCase()}  ${s.fps} fps\nFrame p95 ${s.dtP95} ms  p99 ${s.dtP99} ms\nCPU ${s.cpuP50} ms  GL-Fehler ${s.glErrors}\nFenster ${innerWidth}×${innerHeight}`; }
+    if (!adaptive || !visible) { bad = 0; return; }
+    if (fps < BDO_GL.QUALITY[cur].fps * 0.85) { bad++; good = 0; } else { good++; bad = 0; }
+    const i = ORDER.indexOf(cur);
+    if (bad >= (probe ? 3 : 4) && i > 0) { if (probe) blockedUntil = now + 600000; probe = 0; switchTo(ORDER[i - 1]); return; }
+    if (probe && now - probe > 10000) probe = 0;
+    if (cur !== quality && !probe && now > blockedUntil && now - lastChange > 120000 && good >= 10) { probe = now; switchTo(ORDER[i + 1]); }
+  }, 1000);
+})();
+</script>
+</body>
+</html>
